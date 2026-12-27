@@ -46,6 +46,7 @@ In today's fast-paced digital world, AI is revolutionizing content creation, edi
 |------|------------|------|  
 | **Clipchamp** | Video editor with auto-captioning | [Visit Clipchamp](https://www.clipchamp.com) |  
 | **Jitter** | Motion graphics for text and images | [Visit Jitter](https://www.jitter.video) |  
+| **LobbyClip** | Paid photo-to-video web app for short duo clips from photos of friends, couples or pets | [Visit LobbyClip](https://www.lobbyclip.com/) |  
 | **Mixkit** | Free background music & sound effects | [Visit Mixkit](https://www.mixkit.co) |  
 
 ### 💥 **Video Projects with VFX**  
